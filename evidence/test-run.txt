@@ -1,0 +1,9 @@
+test_api_statement_matches_observed_cases (test_reports.ReportTests) ... ok
+test_header_findings_and_hardening_match_evidence (test_reports.ReportTests) ... ok
+test_report_evidence_links_are_local_and_resolve (test_reports.ReportTests) ... ok
+test_reports_and_template_have_sections_in_order (test_reports.ReportTests) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
