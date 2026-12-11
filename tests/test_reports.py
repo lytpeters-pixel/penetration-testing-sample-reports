@@ -4,7 +4,7 @@ import re
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-SECTIONS = ["Executive summary", "Scope and methodology", "Findings", "Limitations"]
+SECTIONS = ["Executive summary", "Scope and methodology", "Findings", "Validation plan", "Limitations"]
 
 
 class ReportTests(unittest.TestCase):
@@ -44,3 +44,13 @@ class ReportTests(unittest.TestCase):
         self.assertEqual(set(cases["owner_reads_record"]["body"]), {"id", "amount_cents"})
         self.assertEqual(len(cases["valid_page_limit"]["body"]["items"]), 1)
         self.assertTrue(all(case["headers"]["cache-control"] == "no-store" for case in cases.values()))
+
+    def test_control_extension_statements_match_observations(self):
+        cases = {row["case"]: row["observed"] for row in self.load_evidence("api-control-results.json")}
+        for name, status in {"credential_required": 401, "revoked_credential": 401,
+                             "principal_budget": 429, "window_boundary": 200,
+                             "owner_preview": 200, "authoritative_balance": 409,
+                             "invalid_amount": 400, "separate_principal_and_ownership": 404}.items():
+            self.assertEqual(cases[name]["status"], status)
+        self.assertEqual(cases["owner_preview"]["body"]["mode"], "preview")
+        self.assertIn("retry-after", cases["principal_budget"]["headers"])
