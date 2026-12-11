@@ -28,4 +28,22 @@ Walk a reviewer through one finding from the executive summary to the observatio
 
 ## Provenance and results
 
-AI-assisted reports and verification for Peter Olaitan's portfolio. All 4 tests passed on December 9, 2026 with Python 3.9.6 on macOS. Peter's independent reproduction and review are pending.
+AI-assisted reports and verification for Peter Olaitan's portfolio. The original 4 tests passed on December 9, 2026 with Python 3.9.6 on macOS. Peter's independent reproduction and review are pending.
+
+## Upgrade verification
+
+Expanded Markdown sources feed two reproducible consulting-style PDFs. The header report separates fixture validation from deployment acceptance. The API report includes executed authentication, business rule and rate-limit observations. Rebuild the PDFs with ReportLab using the commands below. The original fixture evidence is retained.
+
+```sh
+python3 -m pip install -r requirements-pdf.txt
+python3 -m report_build
+```
+
+```mermaid
+flowchart LR
+    A[Sanitized JSON lab evidence] --> B[Markdown finding and validation narrative] --> C[ReportLab layout] --> D[PDF samples]
+```
+
+[Current test transcript](evidence/test-run.txt)
+
+[HTTP assessment PDF](pdf/http-header-assessment.pdf) · [API assessment PDF](pdf/rest-api-assessment.pdf)
