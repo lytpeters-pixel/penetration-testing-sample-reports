@@ -18,6 +18,10 @@ Record authorized systems, access level, dates, relevant exclusions and how evid
 
 For each finding record a stable ID, affected component, severity and status. Document expected versus observed behavior, prerequisites, impact and a severity rationale. Give prioritized remediation guidance and a concrete validation condition. Mark validation pending until observed. If the assessed controls produced no findings, state that outcome and the scope it applies to.
 
+## Validation plan
+
+Name the owner and acceptance evidence for each action. Record the date and actual result of a retest when performed.
+
 ## Limitations
 
 State material coverage gaps, assumptions and pending work.
