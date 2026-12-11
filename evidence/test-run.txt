@@ -1,9 +1,23 @@
+Python 3.9.6
 test_api_statement_matches_observed_cases (test_reports.ReportTests) ... ok
+test_control_extension_statements_match_observations (test_reports.ReportTests) ... ok
 test_header_findings_and_hardening_match_evidence (test_reports.ReportTests) ... ok
 test_report_evidence_links_are_local_and_resolve (test_reports.ReportTests) ... ok
 test_reports_and_template_have_sections_in_order (test_reports.ReportTests) ... ok
 
 ----------------------------------------------------------------------
-Ran 4 tests in 0.001s
+Ran 5 tests in 0.001s
+
+OK
+
+Python 3.12.16
+test_api_statement_matches_observed_cases (test_reports.ReportTests.test_api_statement_matches_observed_cases) ... ok
+test_control_extension_statements_match_observations (test_reports.ReportTests.test_control_extension_statements_match_observations) ... ok
+test_header_findings_and_hardening_match_evidence (test_reports.ReportTests.test_header_findings_and_hardening_match_evidence) ... ok
+test_report_evidence_links_are_local_and_resolve (test_reports.ReportTests.test_report_evidence_links_are_local_and_resolve) ... ok
+test_reports_and_template_have_sections_in_order (test_reports.ReportTests.test_reports_and_template_have_sections_in_order) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
 
 OK
