@@ -44,6 +44,15 @@ The scope included `/baseline` and `/hardened` in the bundled IPv4 loopback lab 
 
 **Validation** The hardened fixture returned `nosniff` and the analyzer recorded `pass`. Test resource and error responses as well as ordinary HTML.
 
+## Validation plan
+
+| Priority | Owner | Acceptance evidence |
+| --- | --- | --- |
+| 1 | Web delivery owner | Sample the affected HTML route after the change. Confirm the approved framing policy and legitimate embedding in a supported browser. |
+| 2 | Application owner | Sample document, script and error responses. Verify accurate Content-Type and nosniff. |
+
+The hardened fixture comparison was completed. Validation against a changed deployment remains pending.
+
 ## Limitations
 
 The lab did not exercise browser framing, user interaction, authenticated functions, TLS or externally hosted content. Other baseline header omissions are configuration review items here. The two routes are fixtures for different configurations, so the observed contrast demonstrates the proposed configuration and does not establish a production retest.
